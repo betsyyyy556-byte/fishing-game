@@ -1,0 +1,17 @@
+*{box-sizing:border-box}html,body{margin:0;background:#101826;font-family:Georgia,'Trebuchet MS',serif;color:#fff}
+#wrap{position:relative;width:1280px;height:720px;margin:0 auto;overflow:hidden}
+canvas{display:block;width:1280px;height:720px}
+#hud{position:absolute;top:0;left:0;right:0;display:flex;gap:8px;align-items:center;padding:10px 12px;background:linear-gradient(#0009,#0000)}
+.pill{background:#12283acc;border:1px solid #7fd4c955;border-radius:999px;padding:6px 14px;font-size:17px;font-weight:700}
+.sp{flex:1}
+button{background:#173a4dcc;color:#dff6ff;border:1px solid #7fd4c988;border-radius:999px;padding:7px 13px;font:700 15px Georgia;cursor:pointer}
+button:hover,button.on{background:#1f7a6d;color:#fff}
+#prompt{position:absolute;left:50%;transform:translateX(-50%);bottom:14px;background:#0b1c2bd9;border:1px solid #ffd98a88;border-radius:12px;padding:9px 20px;font-size:18px;white-space:nowrap}
+#panel{position:absolute;inset:64px 190px 70px;background:#0d2233f2;border:2px solid #ffd98a;border-radius:18px;padding:22px 30px;overflow:auto;box-shadow:0 20px 60px #000a}
+#panel.hidden{display:none}
+#panel h2{margin:0 0 4px;font-size:34px;color:#ffd98a}#panel p{color:#bfe6f2;margin:4px 0 14px}
+.row{display:flex;align-items:center;gap:14px;background:#ffffff12;border-radius:12px;padding:10px 14px;margin:8px 0;font-size:18px}
+.row b{flex:1}.row small{display:block;color:#a9d3e2;font-size:14px}
+.row button{background:#e8a33d;color:#241300;border:0}.row button:disabled{opacity:.4}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fish{font-size:30px}.rar{font-size:13px;letter-spacing:1px}

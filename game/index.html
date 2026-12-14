@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dawnwater Pier — a fishing day</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="wrap">
+ <canvas id="cv" width="1280" height="720"></canvas>
+ <div id="hud">
+  <div class="pill" id="coins">🪙 40</div>
+  <div class="pill" id="clock">☀ Day 1 · 06:00</div>
+  <div class="pill" id="energy">⚡ Energy 10/10</div>
+  <div class="pill" id="caught">🎣 Caught 0 · 0.0 kg</div>
+  <div class="sp"></div>
+  <button data-spot="0">1 Shallows</button><button data-spot="1">2 Reed Bed</button><button data-spot="2">3 Deep Water</button>
+  <button id="shopBtn">🛒 Shop (B)</button><button id="logBtn">📖 Log (L)</button>
+ </div>
+ <div id="prompt">Hold <b>SPACE</b> / mouse to charge your cast, release to throw. Aim with ← →.</div>
+ <div id="panel" class="hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body></html>
